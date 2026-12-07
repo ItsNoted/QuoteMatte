@@ -8,7 +8,7 @@ A lightweight, browser-based quote graphic designer. Write or paste a quote, cho
 
 - 16:9 landscape (1920 × 1080) and 1:1 square (1080 × 1080)
 - Five system fonts and an adjustable text size slider
-- Twelve coordinated palettes and custom colors
+- Twelve coordinated palettes and custom colors, with optional gradient backgrounds
 - Optional attribution and decorative quotation mark
 - Live preview, automatic wrapping and text fitting
 - PNG export, image clipboard copying and native mobile image sharing

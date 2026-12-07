@@ -7,6 +7,7 @@ export interface Preferences {
   font: Font;
   size: number;
   marks: boolean;
+  gradient: boolean;
   background: string;
   foreground: string;
   accent: string;
@@ -16,7 +17,7 @@ export interface Design extends Preferences {
   author: string;
 }
 export const defaults: Preferences = {
-  ratio: 'wide', font: 'Georgia', size: 76, marks: true,
+  ratio: 'wide', font: 'Georgia', size: 76, marks: true, gradient: false,
   background: '#efe8dc', foreground: '#28241e', accent: '#9b7953'
 };
 export function dimensions(ratio: Ratio): { width: number; height: number } {
