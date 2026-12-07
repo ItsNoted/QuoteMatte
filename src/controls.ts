@@ -1,4 +1,5 @@
 import { palettes } from './palettes';
+import { gradientCSS } from './gradients';
 import type { Design, Font, Preferences, Ratio } from './types';
 
 export function element<T extends HTMLElement>(id: string): T {
@@ -12,6 +13,7 @@ export function bindControls(initial: Preferences, onChange: (design: Design) =>
   const font = element<HTMLSelectElement>('font');
   const size = element<HTMLInputElement>('size');
   const marks = element<HTMLInputElement>('marks');
+  const gradient = element<HTMLInputElement>('gradient');
   const colors = {
     background: element<HTMLInputElement>('background'),
     foreground: element<HTMLInputElement>('foreground'),
@@ -23,6 +25,7 @@ export function bindControls(initial: Preferences, onChange: (design: Design) =>
   font.value = initial.font;
   size.value = String(initial.size);
   marks.checked = initial.marks;
+  gradient.checked = initial.gradient;
   colors.background.value = initial.background;
   colors.foreground.value = initial.foreground;
   colors.accent.value = initial.accent;
@@ -50,11 +53,12 @@ export function bindControls(initial: Preferences, onChange: (design: Design) =>
     ratioButtons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.ratio === ratio)));
     paletteButtons.forEach((b, i) => {
       const p = palettes[i];
+      b.style.background = gradient.checked ? gradientCSS(p[1], p[2], p[3]) : p[1];
       b.setAttribute('aria-pressed', String(p[1] === colors.background.value && p[2] === colors.foreground.value && p[3] === colors.accent.value));
     });
     onChange({
       ratio, quote: quote.value, author: author.value, font: font.value as Font,
-      size: Number(size.value), marks: marks.checked,
+      size: Number(size.value), marks: marks.checked, gradient: gradient.checked,
       background: colors.background.value, foreground: colors.foreground.value, accent: colors.accent.value
     });
   }
@@ -62,6 +66,6 @@ export function bindControls(initial: Preferences, onChange: (design: Design) =>
     ratio = b.dataset.ratio === 'square' ? 'square' : 'wide';
     emit();
   }));
-  [quote, author, font, size, marks, ...Object.values(colors)].forEach(input => input.addEventListener('input', emit));
+  [quote, author, font, size, marks, gradient, ...Object.values(colors)].forEach(input => input.addEventListener('input', emit));
   emit();
 }

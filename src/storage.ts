@@ -10,6 +10,7 @@ export function normalizePreferences(input: unknown): Preferences {
     font: fonts.includes(v.font as Font) ? v.font as Font : defaults.font,
     size: typeof v.size === 'number' && Number.isFinite(v.size) ? Math.min(140, Math.max(28, Math.round(v.size / 2) * 2)) : defaults.size,
     marks: typeof v.marks === 'boolean' ? v.marks : defaults.marks,
+    gradient: typeof v.gradient === 'boolean' ? v.gradient : defaults.gradient,
     background: isColor(v.background) ? v.background : defaults.background,
     foreground: isColor(v.foreground) ? v.foreground : defaults.foreground,
     accent: isColor(v.accent) ? v.accent : defaults.accent

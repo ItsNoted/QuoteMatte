@@ -1,5 +1,6 @@
 import { dimensions, type Design } from './types';
 import { fitText } from './typography';
+import { gradientColors } from './gradients';
 
 export function renderCanvas(canvas: HTMLCanvasElement, design: Design): string {
   const { width: w, height: h } = dimensions(design.ratio);
@@ -8,7 +9,15 @@ export function renderCanvas(canvas: HTMLCanvasElement, design: Design): string 
   const ctx = canvas.getContext('2d');
   if (!ctx) return 'Canvas rendering is unavailable in this browser.';
   const { background, foreground, accent, marks } = design;
-  ctx.fillStyle = background;
+  if (design.gradient) {
+    const gradient = ctx.createLinearGradient(0, 0, w, h);
+    const [start, end] = gradientColors(background, foreground, accent);
+    gradient.addColorStop(0, start);
+    gradient.addColorStop(1, end);
+    ctx.fillStyle = gradient;
+  } else {
+    ctx.fillStyle = background;
+  }
   ctx.fillRect(0, 0, w, h);
   ctx.strokeStyle = accent;
   ctx.lineWidth = 2;

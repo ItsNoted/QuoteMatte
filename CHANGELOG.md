@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Optional gradient backgrounds for existing and custom palettes.
+
 - Native image sharing on supported mobile browsers, with PNG download fallback.
 
 ## 0.1.0
