@@ -3,7 +3,8 @@ import './styles/editor.css';
 import './styles/responsive.css';
 import { bindControls, element } from './controls';
 import { renderCanvas } from './canvas';
-import { copyPNG, savePNG } from './export';
+import { copyPNG, savePNG, pngFile } from './export';
+import { shouldOfferShare, shareImage } from './share';
 import { loadPreferences, savePreferences } from './storage';
 import { dimensions } from './types';
 
@@ -20,11 +21,37 @@ bindControls(loadPreferences(), design => {
   savePreferences(design);
 });
 
-element<HTMLButtonElement>('save').addEventListener('click', async () => {
-  try { await savePNG(canvas); status.textContent = 'PNG saved.'; }
-  catch { status.textContent = 'Export failed. Please try again.'; }
+const exportButton = element<HTMLButtonElement>('save');
+let useShare = shouldOfferShare(navigator);
+function updateExportLabel() {
+  exportButton.textContent = useShare ? 'Share' : 'Save PNG';
+}
+updateExportLabel();
+exportButton.addEventListener('click', async () => {
+  exportButton.disabled = true;
+  try {
+    if (useShare) {
+      const result = await shareImage(pngFile(canvas), navigator);
+      if (result === 'shared') { status.textContent = 'Image shared.'; return; }
+      if (result === 'cancelled') { status.textContent = ''; return; }
+      useShare = false;
+      updateExportLabel();
+    }
+    await savePNG(canvas);
+    status.textContent = 'PNG saved.';
+  } catch {
+    if (useShare) {
+      useShare = false;
+      updateExportLabel();
+      status.textContent = 'Sharing unavailable. Tap Save PNG to download instead.';
+    } else {
+      status.textContent = 'Export failed. Please try again.';
+    }
+  } finally {
+    exportButton.disabled = false;
+  }
 });
 element<HTMLButtonElement>('copy').addEventListener('click', async () => {
   try { await copyPNG(canvas); status.textContent = 'Image copied to clipboard.'; }
-  catch { status.textContent = 'Clipboard unavailable or permission denied. Use Save PNG instead.'; }
+  catch { status.textContent = 'Clipboard unavailable or permission denied. Use ' + (useShare ? 'Share' : 'Save PNG') + ' instead.'; }
 });

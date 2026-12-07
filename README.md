@@ -11,7 +11,7 @@ A lightweight, browser-based quote graphic designer. Write or paste a quote, cho
 - Twelve coordinated palettes and custom colors
 - Optional attribution and decorative quotation mark
 - Live preview, automatic wrapping and text fitting
-- PNG export and image clipboard copying
+- PNG export, image clipboard copying and native mobile image sharing
 - Responsive layout and locally saved appearance preferences
 
 ## Development
@@ -33,7 +33,7 @@ cd QuoteMatte
 docker compose up -d --build
 ```
 
-Visit http://localhost:8080. Image clipboard access generally requires HTTPS or localhost and a compatible browser.
+Visit http://localhost:8080. Image clipboard access and native mobile sharing generally require HTTPS or localhost and a compatible browser. On supported phones and tablets, Share opens the system share sheet with the generated PNG; other devices retain Save PNG.
 
 ## Architecture
 

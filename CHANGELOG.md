@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Native image sharing on supported mobile browsers, with PNG download fallback.
+
 ## 0.1.0
 
 - Initial quote editor with two canvas sizes, five fonts and twelve palettes.
