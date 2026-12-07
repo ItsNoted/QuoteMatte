@@ -7,6 +7,9 @@ import { copyPNG, savePNG, pngFile } from './export';
 import { shouldOfferShare, shareImage } from './share';
 import { loadPreferences, savePreferences } from './storage';
 import { dimensions } from './types';
+import { bindResponsiveLayout } from './layout';
+
+bindResponsiveLayout();
 
 const canvas = element<HTMLCanvasElement>('canvas');
 const status = element<HTMLDivElement>('status');

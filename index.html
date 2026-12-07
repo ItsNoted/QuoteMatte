@@ -14,9 +14,10 @@
 </h1>
 <div class="tag">Words worth framing.</div>
 </div>
-<a href="https://github.com/ItsNoted/QuoteMatte" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<div class="header-right"><a href="https://github.com/ItsNoted/QuoteMatte" target="_blank" rel="noopener noreferrer">GitHub ↗</a><div id="header-actions" class="header-actions"></div></div>
 </header>
 <main class="workspace">
+<div id="desktop-toolbar" class="desktop-toolbar" role="group" aria-label="Canvas and typography controls"></div>
 <section class="controls" aria-label="Design controls">
 <fieldset>
 <legend>Your words</legend>
@@ -25,15 +26,16 @@
 <label for="author" class="spaced-label">Attribution (optional)</label>
 <input id="author" type="text" maxlength="120" placeholder="Author or source">
 </fieldset>
-<fieldset>
+<fieldset id="ratio-controls">
 <legend>Canvas ratio</legend>
 <div class="seg">
 <button type="button" data-ratio="wide" aria-pressed="true">16:9 Landscape</button>
 <button type="button" data-ratio="square" aria-pressed="false">1:1 Square</button>
 </div>
 </fieldset>
-<fieldset>
+<fieldset id="typography-controls">
 <legend>Typography</legend>
+<div class="font-control">
 <label for="font">Font</label>
 <select id="font">
 <option value="Georgia">Classic serif</option>
@@ -42,9 +44,12 @@
 <option value="Times New Roman">Literary serif</option>
 <option value="Courier New">Typewriter</option>
 </select>
+</div>
+<div class="size-control">
 <label for="size" class="spaced-label">Text size <output class="value" id="sizeValue" for="size">76 px</output>
 </label>
 <input id="size" type="range" min="28" max="140" value="76" step="2">
+</div>
 <div class="check-options">
 <label class="check">
 <input id="marks" type="checkbox" checked> Decorative quotation mark</label>
@@ -69,7 +74,7 @@
 <section class="stage" aria-label="Image preview">
 <div class="stage-top">
 <span id="dimensions">1920 × 1080 · PNG</span>
-<div class="actions">
+<div id="export-actions" class="actions">
 <button class="secondary" id="copy" type="button">Copy image</button>
 <button class="primary" id="save" type="button">Save PNG</button>
 </div>

@@ -31,3 +31,93 @@ canvas {
 }
 
 }
+
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.header-actions:empty, .desktop-toolbar:empty { display: none; }
+
+@media (min-width: 1024px) {
+  header {
+    position: relative;
+    padding: 12px 24px;
+    min-height: 64px;
+    background: var(--panel);
+  }
+  header .tag {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin: 0;
+    transform: translate(-50%, -50%);
+  }
+  .header-right .actions { flex-wrap: nowrap; }
+  .workspace {
+    grid-template-columns: 300px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: start;
+    gap: 18px;
+    min-height: 0;
+    max-width: none;
+    padding: 0 24px 24px;
+  }
+  .desktop-toolbar {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    margin: 0 -24px;
+    padding: 12px 24px;
+    background: #1d1e24;
+    border-bottom: 1px solid var(--line);
+  }
+  .desktop-toolbar fieldset { margin: 0; }
+  .desktop-toolbar legend {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  #typography-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+  }
+  .font-control, .size-control { display: flex; align-items: center; gap: 8px; }
+  .font-control label, .size-control label { margin: 0; white-space: nowrap; }
+  .font-control select { width: 148px; padding: 8px 10px; }
+  .size-control input { width: 94px; }
+  .size-control .value { float: none; margin-left: 6px; }
+  .desktop-toolbar .check-options { gap: 8px 12px; }
+  .desktop-toolbar .check { margin: 0; white-space: nowrap; }
+  .desktop-toolbar .seg button { white-space: nowrap; padding: 8px 10px; }
+  .desktop-toolbar #dimensions { margin-left: auto; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .controls {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+  }
+  .controls fieldset:last-child { margin-bottom: 0; }
+  .stage { padding: 0; gap: 12px; background: none; }
+  .stage-top { display: none; }
+  .canvas-area {
+    flex: none;
+    min-height: 0;
+    padding: 0;
+    align-items: flex-start;
+  }
+  canvas {
+    max-height: calc(100dvh - 200px);
+    max-height: max(240px, calc(100dvh - 200px));
+  }
+  .status:empty { display: none; }
+}
