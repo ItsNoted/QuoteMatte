@@ -1,0 +1,33 @@
+@media(max-width:760px) {
+  header {
+  padding:16px
+}
+.workspace {
+  display:flex;
+  flex-direction:column
+}
+.stage {
+  order:-1;
+  padding:18px 14px;
+  gap:9px
+}
+.controls {
+  border-right:0;
+  border-top:1px solid var(--line);
+  padding:20px
+}
+.canvas-area {
+  min-height:0;
+  padding:10px 0
+}
+canvas {
+  max-height:55vh
+}
+.actions button {
+  padding:9px 12px
+}
+.tag {
+  font-size:11px
+}
+
+}

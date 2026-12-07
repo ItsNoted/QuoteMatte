@@ -1,0 +1,2 @@
+export const palettes = [
+['Paper','#efe8dc','#28241e','#9b7953'],['Midnight','#151a25','#f3f2ee','#e6aa64'],['Forest','#203b31','#eff0df','#a5c09b'],['Lilac','#e5ddef','#392b50','#8c6faf'],['Ink','#161616','#f8f8f8','#aaaaaa'],['Ember','#321c18','#ffead7','#f49a59'],['Ocean','#16364a','#e5f4f7','#80c8dc'],['Clay','#e9c5b3','#4a2b22','#a46f53'],['Slate','#333d4b','#f4f2ee','#b6c5d9'],['Sage','#dce5d5','#293a2b','#718c6c'],['Cream','#faf7ef','#2d3435','#969177'],['Plum','#392a42','#f5e5f5','#d2a3d1']] as const;
