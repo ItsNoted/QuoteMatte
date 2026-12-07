@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Compact desktop studio with a horizontal formatting toolbar and top-aligned preview.
+
 - Optional gradient backgrounds for existing and custom palettes.
 
 - Native image sharing on supported mobile browsers, with PNG download fallback.
