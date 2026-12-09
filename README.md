@@ -1,5 +1,7 @@
 # QuoteMatte
 
+[![FOSSFEED Verified Maintainer](https://fossfeed.com/embed/966/badge-maintainer.svg?style=flat)](https://fossfeed.com/p/966)
+
 Words worth framing.
 
 A lightweight, browser-based quote graphic designer. Write or paste a quote, choose a color palette and typography, then copy or save the finished image. All image processing happens locally.
@@ -44,5 +46,3 @@ TypeScript, Vite, modular CSS and the native Canvas API. No runtime packages, ba
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-[![FOSSFEED Verified Maintainer](https://fossfeed.com/embed/966/badge-maintainer.svg?style=flat)](https://fossfeed.com/p/966)
