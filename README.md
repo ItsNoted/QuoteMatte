@@ -44,3 +44,5 @@ TypeScript, Vite, modular CSS and the native Canvas API. No runtime packages, ba
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+[![FOSSFEED Verified Maintainer](https://fossfeed.com/embed/966/badge-maintainer.svg?style=flat)](https://fossfeed.com/p/966)
