@@ -47,9 +47,10 @@ h1 span {
   color:var(--accent)
 }
 .tag {
-  color:var(--muted);
-  font-size:12px;
-  margin-top:4px
+  color:#c1b8d2;
+  font:italic 13px/1.2 Georgia,serif;
+  letter-spacing:.015em;
+  margin-top:3px
 }
 a {
   color:var(--muted);
