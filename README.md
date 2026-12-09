@@ -4,6 +4,8 @@ Words worth framing.
 
 A lightweight, browser-based quote graphic designer. Write or paste a quote, choose a color palette and typography, then copy or save the finished image. All image processing happens locally.
 
+![QuoteMatte editor showing a quote preview, type controls, and color palettes](docs/quotematte-screenshot.png)
+
 ## Features
 
 - 16:9 landscape (1920 × 1080) and 1:1 square (1080 × 1080)
