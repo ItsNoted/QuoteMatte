@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="See QuoteMatte turn a quote into a square graphic with a dark gradient.">
+<title>QuoteMatte Demo</title>
+<style>
+  :root { color-scheme: dark; color: #f5f4f7; background: #101114; font: 16px/1.5 system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 75rem; margin: 0 auto; padding: clamp(14px, 4vw, 36px); }
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+  h1 { font-size: clamp(1.25rem, 4vw, 1.75rem); letter-spacing: -.04em; margin: 0; }
+  h1 span, a { color: #c4b5fd; }
+  a:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 4px; }
+  video { width: 100%; height: auto; display: block; background: #18191e; border-radius: 10px; border: 1px solid #303138; }
+  p { color: #c1b8d2; margin: .75rem 0 0; }
+</style>
+</head>
+<body>
+<main>
+<header><h1>Quote<span>Matte</span> in action</h1><a href="./">Try QuoteMatte</a></header>
+<video width="1120" height="736" autoplay muted loop playsinline controls aria-label="Silent QuoteMatte walkthrough">
+  <source src="./quotematte-demo.mp4" type="video/mp4">
+</video>
+<p>A quick look at the square format, text resizing, and dark gradients. No audio.</p>
+</main>
+</body>
+</html>
