@@ -4,6 +4,6 @@
 
 **Revision reviewed:** `main@9c7b0c8a8e3f0a6be072cb55b76a2fdfc8fd8f34`
 
-Gitleaks found no leaks in 28 commits. Semgrep flagged mutable action tags. npm audit on a freshly resolved test toolchain reported advisories; a tested Vitest upgrade cleared them. The patch is awaiting merge.
+Gitleaks found no leaks in 28 commits. Semgrep flagged mutable action tags for hardening. The tested Vitest upgrade in [PR #8](https://github.com/ItsNoted/QuoteMatte/pull/8) merged after clearing npm audit results; 36 tests passed, and compiled demo artifacts were byte-for-byte identical.
 
-This record documents the scope of this check, not a guarantee of security. No deployment was performed.
+**Merged:** `00cf076b3b5875cab825487709ea4040b7d3f666`. No user-run instance was deployed.
