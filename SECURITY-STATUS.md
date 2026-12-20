@@ -1,9 +1,9 @@
 # Security status
 
-**Checked:** 2026-12-19 (Eastern)
+**Checked:** 2026-12-20 (Eastern)
 
 **Revision reviewed:** `main@5d7729b2cfa2153244c33fb4c0ec0dbac8676aa0`
 
-Gitleaks found no candidates in 35 reachable commits. Semgrep scanned 33 files and flagged mutable GitHub Actions tags as hardening opportunities. npm audit reported zero advisories for the resolved builder package tree. Trivy scanned 72 packages in the isolated Alpine 3.24.4 runtime image and reported no advisories. No confirmed dependency fix was identified this run.
+Gitleaks found no candidates in 36 reachable commits. Semgrep scanned 33 files and flagged six mutable Actions tags as hardening opportunities. npm audit reported no advisories in the resolved builder dependency tree, including development packages. Trivy found no advisories across 72 packages in the isolated Alpine runtime built for this revision.
 
-No running instance was changed or deployed.
+No application patch was confirmed in this review. No running instance was changed or deployed.
