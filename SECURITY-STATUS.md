@@ -1,7 +1,7 @@
 # Security status
 
-**Checked:** 2026-12-26 (Eastern)
+**Checked:** 2026-12-27 (Eastern)
 
-**Revision reviewed:** `main@b572e3611d2c737d4c54c29ae9a52b5e9f83fcd1`
+**Revision reviewed:** `main@c1eec6b2d902d3ffff1af7b36f2d4190b3bf0776`
 
-Gitleaks, Semgrep, Trivy and npm audit completed. No vulnerabilities or actionable findings confirmed. No deployment.
+Gitleaks, Semgrep, fresh Trivy source/runtime and npm audit completed. No vulnerabilities or actionable findings confirmed. No deployment.
