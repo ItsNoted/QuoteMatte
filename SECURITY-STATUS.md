@@ -1,7 +1,7 @@
 # Security status
 
-**Checked:** 2026-12-27 (Eastern)
+**Checked:** 2026-12-28 (Eastern)
 
-**Revision reviewed:** `main@c1eec6b2d902d3ffff1af7b36f2d4190b3bf0776`
+**Revision reviewed:** `main@42693b0d5cff8a6a3733cdd0b2bd27631e5a89eb`
 
-Gitleaks, Semgrep, fresh Trivy source/runtime and npm audit completed. No vulnerabilities or actionable findings confirmed. No deployment.
+Gitleaks, Semgrep, fresh Trivy source/isolated-runtime scans and npm production audit ran; no vulnerabilities confirmed. Existing mutable GitHub Actions tag hardening remains. No deployment.
