@@ -1,7 +1,7 @@
 # Security status
 
-**Checked:** 2026-12-28 (Eastern)
+**Checked:** 2026-12-29 (Eastern)
 
-**Revision reviewed:** `main@42693b0d5cff8a6a3733cdd0b2bd27631e5a89eb`
+**Revision reviewed:** `main@b948795be6ca55339982b713aaebe57067db6765`
 
-Gitleaks, Semgrep, fresh Trivy source/isolated-runtime scans and npm production audit ran; no vulnerabilities confirmed. Existing mutable GitHub Actions tag hardening remains. No deployment.
+Gitleaks, Semgrep and fresh Trivy source/isolated-runtime scans completed; Trivy reported no vulnerabilities. Mutable workflow action tags remain; optional npm audit could not run without a lockfile (no declared production npm dependencies). No deployment.
